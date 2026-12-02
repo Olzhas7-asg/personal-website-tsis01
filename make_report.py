@@ -66,7 +66,7 @@ T(['Item', 'Status', 'Evidence'], [
     ['Content, privacy and ethics review (T2)', 'DONE', 'Section 2'],
     ['Design, sitemap, wireframes, UML (T3)', 'DONE', 'Section 3, docs/diagrams.md'],
     ['Vibe-coded implementation, repository, README/AGENTS (T4)', 'DONE', 'Section 4, git log'],
-    ['Three-language experience (T5)', 'DONE', 'Section 5 (55 keys x 3 languages)'],
+    ['Three-language experience (T5)', 'DONE', 'Section 5 (61 keys x 3 languages)'],
     ['Testing: 19 automated tests, traceability (T6)', 'DONE: 19/19 PASS', 'Section 6'],
     ['Manual user testing with another person (T6)', 'PENDING: author to run and record', 'Section 6.3 form'],
     ['AI workflow log and agentic review (T7)', 'DONE for this build', 'Section 7'],
@@ -149,7 +149,7 @@ H('2.1 Content inventory (all three languages)', 2)
 T(['Item', 'KK', 'RU', 'EN', 'Source / owner'], [
     ['Name, introduction, about text', 'yes', 'yes', 'yes', 'Written by AI from the student\'s brief; reviewed by the student'],
     ['Navigation labels, buttons, footer', 'yes', 'yes', 'yes', 'Own text'],
-    ['Education and plans text', 'yes', 'yes', 'yes', 'Student (details to be completed)'],
+    ['Education and plans text', 'yes', 'yes', 'yes', 'Student (provided)'],
     ['Portfolio descriptions', 'yes', 'yes', 'yes', 'Student'],
     ['Form labels and validation messages', 'yes', 'yes', 'yes', 'Own text'],
     ['Page titles and meta', 'yes', 'yes', 'yes', 'Own text'],
@@ -217,11 +217,11 @@ H('4.3 Repository and clean-up', 2)
 CODE('43d49df test: 19 automated tests and diagram generator\n1f05aff feat: multilingual KK/RU/EN static site (4 pages)\n77054f0 docs: add README, AGENTS, license and diagram sources')
 B(['README.md: structure, commands, pre-launch checklist, licence. AGENTS.md: scope, rules, commands, acceptance criteria.',
    'Inspection of generated files: no dependencies (no package.json, no node_modules), no placeholder lorem ipsum, no external URLs, no secrets (test T19).',
-   'Fabricated-claim check: AI-written text about education/achievements was reduced to verified facts; unknown fields say "to be added by the author".'])
+   'Fabricated-claim check: personal facts (major: Information Systems; school: Aristan Specialized Lyceum; 2nd place at an international mathematics olympiad; KMS in boxing; interests: reading, sports) were supplied by the student; the remaining unknown items are not invented.'])
 
 # ---------- T5 ----------
 H('5. Multilingual and accessible experience (Task 5)')
-B(['Complete Kazakh, Russian and English versions: 55 dictionary keys per language (test T05 proves identical key sets), covering navigation, content, buttons, validation messages and page titles.',
+B(['Complete Kazakh, Russian and English versions: 61 dictionary keys per language (test T05 proves identical key sets), covering navigation, content, buttons, validation messages and page titles.',
    'Language switcher (KK | RU | EN) is in the header of every page; the current page stays open and the choice is kept (tests T02, T03, T04).',
    'html lang attribute updated on each switch; charset UTF-8 declared; Kazakh letters (ә, ғ, қ, ң, ө, ұ, ү, һ, і) render correctly in the screenshots below.',
    'Terminology is consistent (e.g. "Education / Образование / Білім", "Portfolio", "Contact / Контакты / Байланыс"). Translations were produced by the AI assistant and must be proof-read by the author; no untranslated English text remains on the pages.'])
@@ -319,7 +319,7 @@ T(['Field', 'Value'], [['Public HTTPS URL', '[to be filled after deployment]'], 
                       ['Launch date', '[to be filled]'], ['Hosting limitations', 'Free InfinityFree plan: ads/banner may be injected, limited resources, static files only (sufficient for this site).']], [5, 11.5])
 H('8.4 Reflection', 2)
 refl = ('My first prompt was only the assignment file and a request to complete it, so the first version of the project began as a list of eight tasks rather than as code. Reading the slides carefully changed the plan: the assignment is not only about building a website, it is about proving an engineering process. Therefore, before any code was generated, I fixed requirements with stable identifiers, decided what personal data may be public, and chose a simple architecture. That order was the main change between the first prompt and the working site.\n\n'
-        'The AI assistant produced the first usable version quickly: four pages, a dictionary of texts in Kazakh, Russian and English, a language switcher and a validated contact form. The speed was useful, but it also showed the main danger of vibe coding: fast output can contain invented facts or hidden mistakes. For this reason I kept unknown personal details, such as the exact major and school, marked as to be added instead of letting the assistant guess, and I wrote the rule into AGENTS.md.\n\n'
+        'The AI assistant produced the first usable version quickly: four pages, a dictionary of texts in Kazakh, Russian and English, a language switcher and a validated contact form. The speed was useful, but it also showed the main danger of vibe coding: fast output can contain invented facts or hidden mistakes. For this reason I did not let the assistant guess personal details: the major, school, achievements and interests were supplied by me, and anything unknown stays unpublished, and I wrote the rule into AGENTS.md.\n\n'
         'I verified the result in several ways. Nineteen automated tests ran in a real browser and all of them passed after one fix: the first run found a missing favicon that produced a console error. The tests check navigation, switching between the three languages, persistence of the selected language, equal translation keys in all languages, link integrity, form validation, protection against HTML injection, responsive layouts at three widths, basic accessibility, keyboard focus and error handling. I also looked at screenshots of the Kazakh, Russian and English versions on desktop and on a phone-sized screen to confirm that the Cyrillic and Kazakh letters are displayed correctly.\n\n'
         'There are limitations that I want to state honestly. The site is not yet published, so HTTPS, hosted-environment behaviour and the public URL are still unverified. The manual test with another person has not been carried out yet. The translations were generated with AI help and should be proof-read by a native speaker, especially the Kazakh technical terms. The contact form depends on the visitor\'s own email program because a static host has no server code, and the contact address must still be set. Authentication was intentionally left out, because a decorative login would add risk without value.\n\n'
         'The next improvement is to finish the launch checklist, collect feedback from at least one real tester, and then extend the portfolio with real projects and evidence of skills, adding links only when they are safe to publish. After that I would add an optional fourth language and more automated checks such as colour-contrast measurement.')
