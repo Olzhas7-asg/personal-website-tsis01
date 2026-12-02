@@ -128,6 +128,8 @@ with sync_playwright() as p:
         m.goto(B + f'index.html?lang={l}'); m.wait_for_timeout(1000); m.screenshot(path=f'{SHOTS}/home_{l}_mobile.png')
     m.goto(B + 'contact.html?lang=ru'); m.click('button.btn'); m.wait_for_timeout(300); m.screenshot(path=f'{SHOTS}/contact_ru_mobile.png')
     br.close()
+    json.dump(res, open(os.path.join(ROOT, 'docs', 'test_results.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(sum(r[2] == 'PASS' for r in res), '/', len(res), flush=True); os._exit(0)
 
 json.dump(res, open(os.path.join(ROOT, 'docs', 'test_results.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(sum(r[2] == 'PASS' for r in res), '/', len(res))

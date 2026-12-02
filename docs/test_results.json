@@ -1,0 +1,116 @@
+[
+ [
+  "T01",
+  "Navigation between all four pages",
+  "PASS",
+  ""
+ ],
+ [
+  "T02",
+  "Language switching KK/RU/EN on every page",
+  "PASS",
+  "[]"
+ ],
+ [
+  "T03",
+  "Chosen language is kept after navigation",
+  "PASS",
+  ""
+ ],
+ [
+  "T04",
+  "Language restored from localStorage on a plain URL",
+  "PASS",
+  ""
+ ],
+ [
+  "T05",
+  "Translation key parity KK = RU = EN",
+  "PASS",
+  "55 keys each"
+ ],
+ [
+  "T06",
+  "Every data-i18n key used in HTML exists in dictionary",
+  "PASS",
+  "set()"
+ ],
+ [
+  "T07",
+  "Page metadata (title) translated",
+  "PASS",
+  "Контакты — Нурлан Олжас | Байланыс — Нұрлан Олжас"
+ ],
+ [
+  "T08",
+  "All internal links and assets return HTTP 200",
+  "PASS",
+  "[]"
+ ],
+ [
+  "T09",
+  "Form: empty submit shows translated errors",
+  "PASS",
+  "Введите имя (не менее 2 символов)."
+ ],
+ [
+  "T10",
+  "Form: error messages re-translate on language switch",
+  "PASS",
+  "Дұрыс email мекенжайын енгізіңіз."
+ ],
+ [
+  "T11",
+  "Form: invalid email rejected",
+  "PASS",
+  ""
+ ],
+ [
+  "T12",
+  "Form: valid input accepted",
+  "PASS",
+  ""
+ ],
+ [
+  "T13",
+  "Security: HTML in input is never injected into the DOM",
+  "PASS",
+  ""
+ ],
+ [
+  "T14",
+  "Responsive: no horizontal scroll at 375/768/1280 px",
+  "PASS",
+  "[]"
+ ],
+ [
+  "T15",
+  "Accessibility: one h1, skip link, labels, aria-current, UTF-8",
+  "PASS",
+  "[]"
+ ],
+ [
+  "T16",
+  "Keyboard: first Tab stop is the skip link",
+  "PASS",
+  "skip"
+ ],
+ [
+  "T18",
+  "No JavaScript/console errors during test run",
+  "PASS",
+  "[]"
+ ],
+ [
+  "T17",
+  "Error handling: unknown URL returns 404 (no crash)",
+  "PASS",
+  ""
+ ],
+ [
+  "T19",
+  "No external requests, trackers or secrets in source",
+  "PASS",
+  ""
+ ]
+]
