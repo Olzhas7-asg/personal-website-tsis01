@@ -325,7 +325,7 @@ for i, f in enumerate(['live_home_kk_mobile', 'live_portfolio_en_mobile']):
     t.rows[0].cells[i].paragraphs[0].add_run().add_picture(os.path.join(SH, f + '.png'), width=Cm(5.5))
 doc.add_paragraph('Figure: live site on a 375 px mobile viewport')
 H('8.3 Launch record', 2)
-T(['Field', 'Value'], [['Public HTTPS URL', 'https://id24b031949.infinityfree.me'], ['Final commit identifier', '2cdd953 (git tag v1.0)'], ['Repository', 'https://github.com/Olzhas7-asg/personal-website-tsis01'],
+T(['Field', 'Value'], [['Public HTTPS URL', 'https://id24b031949.infinityfree.me'], ['Final commit identifier', '77beb7b (git tag v1.1)'], ['Repository', 'https://github.com/Olzhas7-asg/personal-website-tsis01'],
                       ['Launch date', '03 December 2026'], ['Hosting limitations', 'Free InfinityFree plan: ads/banner may be injected, limited resources, static files only (sufficient for this site).']], [5, 11.5])
 H('8.4 Reflection', 2)
 refl = ('My first prompt was only the assignment file and a request to complete it, so the first version of the project began as a list of eight tasks rather than as code. Reading the slides carefully changed the plan: the assignment is not only about building a website, it is about proving an engineering process. Therefore, before any code was generated, I fixed requirements with stable identifiers, decided what personal data may be public, and chose a simple architecture. That order was the main change between the first prompt and the working site.\n\n'
