@@ -2,7 +2,7 @@ T01 Navigation between all four pages PASS
 T02 Language switching KK/RU/EN on every page PASS []
 T03 Chosen language is kept after navigation PASS 
 T04 Language restored from localStorage on a plain URL PASS 
-T05 Translation key parity KK = RU = EN PASS 61 keys each
+T05 Translation key parity KK = RU = EN PASS 69 keys each
 T06 Every data-i18n key used in HTML exists in dictionary PASS set()
 T07 Page metadata (title) translated PASS Контакты — Нурлан Олжас | Байланыс — Нұрлан Олжас
 T08 All internal links and assets return HTTP 200 PASS []

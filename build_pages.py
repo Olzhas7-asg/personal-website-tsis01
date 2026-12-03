@@ -29,7 +29,7 @@ pages = {
 <dt data-i18n="edu.univ"></dt><dd data-i18n="edu.univV"></dd><dt data-i18n="edu.major"></dt><dd data-i18n="edu.majorV"></dd>
 <dt data-i18n="edu.school"></dt><dd data-i18n="edu.schoolV"></dd><dt data-i18n="edu.plans"></dt><dd data-i18n="edu.plansV"></dd></dl>''',
 'portfolio': '''<h1 data-i18n="pf.title">Portfolio</h1><h2 data-i18n="pf.subjects"></h2><div class="grid">
-<article class="card"><h3 data-i18n="pf.s0"></h3><p data-i18n="pf.s0t"></p></article><article class="card"><h3 data-i18n="pf.s1"></h3><p data-i18n="pf.s1t"></p></article><article class="card"><h3 data-i18n="pf.s2"></h3><p data-i18n="pf.s2t"></p></article></div>
+<article class="card"><h3 data-i18n="pf.s0"></h3><p data-i18n="pf.s0t"></p></article><article class="card"><h3 data-i18n="pf.s1"></h3><p data-i18n="pf.s1t"></p></article><article class="card"><h3 data-i18n="pf.s2"></h3><p data-i18n="pf.s2t"></p></article><article class="card"><h3 data-i18n="pf.s3"></h3><p data-i18n="pf.s3t"></p></article><article class="card"><h3 data-i18n="pf.s4"></h3><p data-i18n="pf.s4t"></p></article><article class="card"><h3 data-i18n="pf.s5"></h3><p data-i18n="pf.s5t"></p></article><article class="card"><h3 data-i18n="pf.s6"></h3><p data-i18n="pf.s6t"></p></article></div>
 <h2 data-i18n="pf.projects"></h2><article class="card"><h3 data-i18n="pf.p1"></h3><p data-i18n="pf.p1t"></p><span class="tag">HTML</span> <span class="tag">CSS</span> <span class="tag">JavaScript</span></article>
 <h2 data-i18n="pf.interests"></h2><p data-i18n="pf.iT"></p>
 <h2 data-i18n="pf.ach"></h2><p data-i18n="pf.achT"></p>
