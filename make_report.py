@@ -325,7 +325,7 @@ for i, f in enumerate(['live_home_kk_mobile', 'live_portfolio_en_mobile']):
     t.rows[0].cells[i].paragraphs[0].add_run().add_picture(os.path.join(SH, f + '.png'), width=Cm(5.5))
 doc.add_paragraph('Figure: live site on a 375 px mobile viewport')
 H('8.3 Launch record', 2)
-T(['Field', 'Value'], [['Public HTTPS URL', 'https://id24b031949.infinityfree.me'], ['Final commit identifier', '2cdd953 (git tag v1.0)'],
+T(['Field', 'Value'], [['Public HTTPS URL', 'https://id24b031949.infinityfree.me'], ['Final commit identifier', '2cdd953 (git tag v1.0)'], ['Repository', 'https://github.com/Olzhas7-asg/personal-website-tsis01'],
                       ['Launch date', '03 December 2026'], ['Hosting limitations', 'Free InfinityFree plan: ads/banner may be injected, limited resources, static files only (sufficient for this site).']], [5, 11.5])
 H('8.4 Reflection', 2)
 refl = ('My first prompt was only the assignment file and a request to complete it, so the first version of the project began as a list of eight tasks rather than as code. Reading the slides carefully changed the plan: the assignment is not only about building a website, it is about proving an engineering process. Therefore, before any code was generated, I fixed requirements with stable identifiers, decided what personal data may be public, and chose a simple architecture. That order was the main change between the first prompt and the working site.\n\n'
@@ -337,6 +337,6 @@ for para in refl.split('\n\n'): P(para)
 P(f'Reflection length: {len(refl.split())} words.', italic=True)
 
 H('Appendix A. Submission package mapping')
-T(['Required file', 'Where it is'], [['01_Report.pdf', 'This document (export to PDF from Word)'], ['02_Source or repository link', 'Folder with site/, README.md, AGENTS.md, docs/diagrams.md, LICENSE and git history (publish to GitHub or a vibe-coding platform and paste the link)'],
+T(['Required file', 'Where it is'], [['01_Report.pdf', 'This document (export to PDF from Word)'], ['02_Source or repository link', 'https://github.com/Olzhas7-asg/personal-website-tsis01 (site/, README.md, AGENTS.md, docs/diagrams.md, LICENSE, git history, tag v1.0)'],
                                       ['03_AI_Evidence.pdf', 'Export the full Claude Code conversation (prompts and complete responses, at least 6 exchanges) plus the evaluation in Section 7'], ['04_Demo.txt', 'Public HTTPS URL, final commit id, known limitations (no login, so no test credentials)']], [5, 11.5])
 out = os.path.join(R, 'TSIS01_Report_Nurlan_Olzhas_ID24B031949.docx'); doc.save(out); print(out, len(refl.split()))
