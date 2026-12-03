@@ -66,7 +66,7 @@ T(['Item', 'Status', 'Evidence'], [
     ['Content, privacy and ethics review (T2)', 'DONE', 'Section 2'],
     ['Design, sitemap, wireframes, UML (T3)', 'DONE', 'Section 3, docs/diagrams.md'],
     ['Vibe-coded implementation, repository, README/AGENTS (T4)', 'DONE', 'Section 4, git log'],
-    ['Three-language experience (T5)', 'DONE', 'Section 5 (79 keys x 3 languages)'],
+    ['Three-language experience (T5)', 'DONE', 'Section 5 (80 keys x 3 languages)'],
     ['Testing: 19 automated tests, traceability (T6)', 'DONE: 19/19 PASS', 'Section 6'],
     ['Manual user testing with another person (T6)', 'PENDING: author to run and record', 'Section 6.3 form'],
     ['AI workflow log and agentic review (T7)', 'DONE for this build', 'Section 7'],
@@ -154,7 +154,7 @@ T(['Item', 'KK', 'RU', 'EN', 'Source / owner'], [
     ['Form labels and validation messages', 'yes', 'yes', 'yes', 'Own text'],
     ['Page titles and meta', 'yes', 'yes', 'yes', 'Own text'],
     ['Avatar', '-', '-', '-', 'CSS gradient drawn by the student\'s code, no photograph, no copyright issue'],
-    ['Icons / fonts / images / certificates', '-', '-', '-', 'None used; system font stack; no external items'],
+    ['Icons / fonts / images / certificates', '-', '-', '-', 'None used; system font stack; the only external item is one link to the author's own public GitHub repository'],
 ], [5, 1.2, 1.2, 1.2, 7.9], 8.5)
 H('2.2 Classification of personal details', 2)
 T(['Detail', 'Class', 'Reason'], [
@@ -221,7 +221,7 @@ B(['README.md: structure, commands, pre-launch checklist, licence. AGENTS.md: sc
 
 # ---------- T5 ----------
 H('5. Multilingual and accessible experience (Task 5)')
-B(['Complete Kazakh, Russian and English versions: 79 dictionary keys per language (test T05 proves identical key sets), covering navigation, content, buttons, validation messages and page titles.',
+B(['Complete Kazakh, Russian and English versions: 80 dictionary keys per language (test T05 proves identical key sets), covering navigation, content, buttons, validation messages and page titles.',
    'Language switcher (KK | RU | EN) is in the header of every page; the current page stays open and the choice is kept (tests T02, T03, T04).',
    'html lang attribute updated on each switch; charset UTF-8 declared; Kazakh letters (ә, ғ, қ, ң, ө, ұ, ү, һ, і) render correctly in the screenshots below.',
    'Terminology is consistent (e.g. "Education / Образование / Білім", "Portfolio", "Contact / Контакты / Байланыс"). Translations were produced by the AI assistant and must be proof-read by the author; no untranslated English text remains on the pages.'])
