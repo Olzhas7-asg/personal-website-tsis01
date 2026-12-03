@@ -154,7 +154,7 @@ T(['Item', 'KK', 'RU', 'EN', 'Source / owner'], [
     ['Form labels and validation messages', 'yes', 'yes', 'yes', 'Own text'],
     ['Page titles and meta', 'yes', 'yes', 'yes', 'Own text'],
     ['Avatar', '-', '-', '-', 'CSS gradient drawn by the student\'s code, no photograph, no copyright issue'],
-    ['Icons / fonts / images / certificates', '-', '-', '-', 'None used; system font stack; the only external item is one link to the author's own public GitHub repository'],
+    ['Icons / fonts / images / certificates', '-', '-', '-', 'None used; system font stack; the only external item is one link to the author own public GitHub repository'],
 ], [5, 1.2, 1.2, 1.2, 7.9], 8.5)
 H('2.2 Classification of personal details', 2)
 T(['Detail', 'Class', 'Reason'], [
