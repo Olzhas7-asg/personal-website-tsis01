@@ -64,7 +64,7 @@ with sync_playwright() as p:
     ok = True; bad = []
     for f in pages:
         pg.goto(B + f)
-        for h in pg.eval_on_selector_all('a[href],link[href],script[src]', 'e=>e.map(x=>x.getAttribute("href")||x.getAttribute("src"))'):
+        for h in pg.eval_on_selector_all('a[href],link[href],script[src],img[src]', 'e=>e.map(x=>x.getAttribute("href")||x.getAttribute("src"))'):
             if h.startswith('#') or h.startswith('https://github.com/llifwx/'): continue
             r = ctx.request.get(B + h)
             if r.status != 200: ok = False; bad.append((f, h, r.status))

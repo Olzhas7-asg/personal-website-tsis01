@@ -19,7 +19,7 @@ foot = '''
 '''
 cur = ' aria-current="page"'
 pages = {
-'index': '''<section class="hero"><div class="avatar" role="img" aria-label="Decorative gradient avatar"></div><div><p class="lead" data-i18n="home.hi">Hello, I am</p><h1 data-i18n="home.name">Nurlan Olzhas</h1><p class="lead" data-i18n="home.lead">KBTU student.</p></div></section>
+'index': '''<section class="hero"><img class="avatar" src="img/avatar.jpg" width="160" height="160" alt="Photo of Nurlan Olzhas" data-i18n-alt="home.alt"><div><p class="lead" data-i18n="home.hi">Hello, I am</p><h1 data-i18n="home.name">Nurlan Olzhas</h1><p class="lead" data-i18n="home.lead">KBTU student.</p></div></section>
 <h2 data-i18n="home.about">About me</h2><p data-i18n="home.aboutText"></p>
 <h2 data-i18n="home.cards">Explore</h2><div class="grid">
 <a class="card" href="education.html"><h3 data-i18n="home.c1">Education</h3><p data-i18n="home.c1t"></p></a>

@@ -19,7 +19,7 @@ main{max-width:1000px;margin:auto;padding:2rem 1rem 3rem}
 h1{font-size:clamp(1.9rem,5vw,3rem);margin:.2rem 0 .5rem;line-height:1.2}
 h2{margin-top:2rem;color:var(--accent)}
 .hero{display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:center;animation:fade .8s ease both}
-.avatar{width:128px;height:128px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.avatar{width:160px;height:160px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);display:block}
 .lead{color:var(--muted);font-size:1.15rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
 .card{display:block;background:var(--card);border:1px solid #334155;border-radius:.8rem;padding:1rem 1.2rem;transition:transform .2s,border-color .2s;animation:fade .8s ease both}

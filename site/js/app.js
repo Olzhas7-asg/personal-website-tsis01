@@ -14,6 +14,7 @@
   function apply(l) {
     document.documentElement.lang = l;
     document.querySelectorAll("[data-i18n]").forEach(function (e) { e.textContent = t(l, e.dataset.i18n); });
+    document.querySelectorAll("[data-i18n-alt]").forEach(function (e) { e.alt = t(l, e.dataset.i18nAlt); });
     document.title = t(l, "meta." + document.body.dataset.page);
     document.querySelectorAll(".langs button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === l)); });
     document.querySelector(".langs").setAttribute("aria-label", t(l, "langlabel"));

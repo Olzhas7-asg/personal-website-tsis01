@@ -3,7 +3,7 @@ window.I18N = {
 en:{
  "meta.index":"Nurlan Olzhas — Personal Website","meta.education":"Education — Nurlan Olzhas","meta.portfolio":"Portfolio — Nurlan Olzhas","meta.contact":"Contact — Nurlan Olzhas",
  "skip":"Skip to content","nav.home":"Home","nav.education":"Education","nav.portfolio":"Portfolio","nav.contact":"Contact","langlabel":"Language",
- "home.hi":"Hello, I am","home.name":"Nurlan Olzhas","home.lead":"Student of Kazakh-British Technical University (KBTU), learning to build reliable software.",
+ "home.hi":"Hello, I am","home.alt":"Photo of Nurlan Olzhas","home.name":"Nurlan Olzhas","home.lead":"Student of Kazakh-British Technical University (KBTU), learning to build reliable software.",
  "home.about":"About me","home.aboutText":"I am a student at KBTU studying Information Systems. This website was created with an AI coding assistant as part of the Software Engineering course (TSIS #01) and documents the full engineering process: requirements, design, coding, testing and launch.",
  "home.cards":"Explore","home.c1":"Education","home.c1t":"KBTU, major and previous school.","home.c2":"Portfolio","home.c2t":"Subjects, projects, interests and achievements.","home.c3":"Contact","home.c3t":"A safe way to get in touch.",
  "edu.title":"Education","edu.univ":"University","edu.univV":"Kazakh-British Technical University (KBTU), Almaty","edu.major":"Major","edu.majorV":"Information Systems","edu.school":"Previous high school","edu.schoolV":"Aristan Specialized Lyceum","edu.plans":"Future plans","edu.plansV":"To become a professional software engineer, to learn secure and reliable system design, and to work on projects that are useful to people.",
@@ -27,7 +27,7 @@ en:{
 ru:{
  "meta.index":"Нурлан Олжас — Персональный сайт","meta.education":"Образование — Нурлан Олжас","meta.portfolio":"Портфолио — Нурлан Олжас","meta.contact":"Контакты — Нурлан Олжас",
  "skip":"Перейти к содержимому","nav.home":"Главная","nav.education":"Образование","nav.portfolio":"Портфолио","nav.contact":"Контакты","langlabel":"Язык",
- "home.hi":"Здравствуйте, я","home.name":"Нурлан Олжас","home.lead":"Студент Казахстанско-Британского технического университета (КБТУ), учусь создавать надёжное программное обеспечение.",
+ "home.hi":"Здравствуйте, я","home.alt":"Фотография Нурлана Олжаса","home.name":"Нурлан Олжас","home.lead":"Студент Казахстанско-Британского технического университета (КБТУ), учусь создавать надёжное программное обеспечение.",
  "home.about":"Обо мне","home.aboutText":"Я студент КБТУ, изучаю информационные системы. Этот сайт создан с помощью ИИ-ассистента в рамках курса «Программная инженерия» (TSIS #01) и документирует весь инженерный процесс: требования, проектирование, программирование, тестирование и запуск.",
  "home.cards":"Разделы","home.c1":"Образование","home.c1t":"КБТУ, специальность и предыдущая школа.","home.c2":"Портфолио","home.c2t":"Предметы, проекты, интересы и достижения.","home.c3":"Контакты","home.c3t":"Безопасный способ связаться.",
  "edu.title":"Образование","edu.univ":"Университет","edu.univV":"Казахстанско-Британский технический университет (КБТУ), Алматы","edu.major":"Специальность","edu.majorV":"Информационные системы","edu.school":"Предыдущая школа","edu.schoolV":"Специализированный лицей «Арыстан»","edu.plans":"Планы на будущее","edu.plansV":"Стать профессиональным инженером-программистом, изучать проектирование безопасных и надёжных систем и участвовать в полезных людям проектах.",
@@ -51,7 +51,7 @@ ru:{
 kk:{
  "meta.index":"Нұрлан Олжас — Жеке сайт","meta.education":"Білім — Нұрлан Олжас","meta.portfolio":"Портфолио — Нұрлан Олжас","meta.contact":"Байланыс — Нұрлан Олжас",
  "skip":"Мазмұнға өту","nav.home":"Басты бет","nav.education":"Білім","nav.portfolio":"Портфолио","nav.contact":"Байланыс","langlabel":"Тіл",
- "home.hi":"Сәлем, мен","home.name":"Нұрлан Олжас","home.lead":"Қазақстан-Британ техникалық университетінің (ҚБТУ) студентімін, сенімді бағдарламалық қамтамасыз ету жасауды үйреніп жүрмін.",
+ "home.hi":"Сәлем, мен","home.alt":"Нұрлан Олжастың фотосы","home.name":"Нұрлан Олжас","home.lead":"Қазақстан-Британ техникалық университетінің (ҚБТУ) студентімін, сенімді бағдарламалық қамтамасыз ету жасауды үйреніп жүрмін.",
  "home.about":"Мен туралы","home.aboutText":"Мен ҚБТУ студентімін, ақпараттық жүйелерді оқимын. Бұл сайт «Бағдарламалық инженерия» курсы (TSIS #01) аясында жасанды интеллект көмекшісінің көмегімен жасалды және бүкіл инженерлік процесті құжаттайды: талаптар, жобалау, бағдарламалау, тестілеу және іске қосу.",
  "home.cards":"Бөлімдер","home.c1":"Білім","home.c1t":"ҚБТУ, мамандық және бұрынғы мектеп.","home.c2":"Портфолио","home.c2t":"Пәндер, жобалар, қызығушылықтар және жетістіктер.","home.c3":"Байланыс","home.c3t":"Хабарласудың қауіпсіз тәсілі.",
  "edu.title":"Білім","edu.univ":"Университет","edu.univV":"Қазақстан-Британ техникалық университеті (ҚБТУ), Алматы","edu.major":"Мамандық","edu.majorV":"Ақпараттық жүйелер","edu.school":"Бұрынғы мектеп","edu.schoolV":"«Арыстан» мамандандырылған лицейі","edu.plans":"Болашақ жоспарлар","edu.plansV":"Кәсіби бағдарламалық инженер болу, қауіпсіз әрі сенімді жүйелерді жобалауды үйрену және адамдарға пайдалы жобаларда жұмыс істеу.",
