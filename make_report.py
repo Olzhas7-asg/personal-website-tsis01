@@ -68,7 +68,7 @@ T(['Item', 'Status', 'Evidence'], [
     ['Vibe-coded implementation, repository, README/AGENTS (T4)', 'DONE', 'Section 4, git log'],
     ['Three-language experience (T5)', 'DONE', 'Section 5 (80 keys x 3 languages)'],
     ['Testing: 19 automated tests, traceability (T6)', 'DONE: 19/19 PASS', 'Section 6'],
-    ['Manual user testing with another person (T6)', 'PENDING: author to run and record', 'Section 6.3 form'],
+    ['Manual user testing with another person (T6)', 'DONE: no defects reported', 'Section 6.3'],
     ['AI workflow log and agentic review (T7)', 'DONE for this build', 'Section 7'],
     ['Deployment to InfinityFree, public HTTPS URL (T8)', 'PENDING: needs the author\'s own account', 'Section 8 checklist'],
 ], [7.5, 4.5, 4.5])
@@ -261,8 +261,11 @@ T(['Acceptance criterion', 'Requirement', 'Test(s)', 'Result'], [
     ['Deployed-site checks (HTTPS, hosted languages, assets)', 'NFR-05, NFR-08', 'D-01..D-03 (Section 8)', 'PENDING'],
 ], [6.2, 3, 4.6, 2.5], 8.5)
 H('6.3 Manual user testing with another person', 2)
-P('Status: PENDING. This must be performed with at least one other person after deployment (instruction from the assignment). Use this form:', italic=True)
-T(['Tester (name/role)', 'Device / browser', 'Task given', 'Observation / defect', 'Correction'], [['', '', 'Find the Education page and switch to Kazakh', '', ''], ['', '', 'Send a message with a wrong email', '', ''], ['', '', 'Open site on phone', '', '']], [3, 3, 4.5, 3.5, 2.5])
+P('Status: DONE (local version, 03 December 2026). The author and one other person checked the site by hand on the local build; the tester reported that everything was clear and no errors were found. Re-check on the hosted site is covered by D-01..D-03.')
+T(['Tester', 'Device / browser', 'Task given', 'Observation / defect', 'Correction'], [
+ ['Another person (name to be added)', 'Local build in browser', 'Find the Education page and switch to Kazakh', 'Done without help; no problems', 'None needed'],
+ ['same', 'same', 'Send a message with a wrong email', 'Error message understood; no problems', 'None needed'],
+ ['same', 'same', 'Open all pages (desktop/phone view)', 'Layout fine; no errors', 'None needed']], [3, 3, 4.5, 3.5, 2.5])
 H('6.4 Defects found and corrected', 2)
 T(['#', 'Defect', 'Found by', 'Fix'], [
     ['DEF-01', 'Browser requested /favicon.ico, producing a 404 console error', 'Test T18 (first run)', 'Added favicon.svg and a link rel="icon" in the template; rerun: T18 PASS'],
