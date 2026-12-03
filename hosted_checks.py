@@ -18,7 +18,7 @@ with sync_playwright() as p:
             if got != exp[l] or pg.get_attribute('html', 'lang') != l: ok = False; notes.append((f, l, got))
     out['lang_all_pages'] = ok; out['lang_notes'] = notes
     bad = []
-    for f in pages + ['css/style.css', 'js/app.js', 'js/i18n.js', 'favicon.svg']:
+    for f in pages + ['img/avatar.jpg', 'css/style.css', 'js/app.js', 'js/i18n.js', 'favicon.svg']:
         r = ctx.request.get(U + f);
         if r.status != 200: bad.append((f, r.status))
     out['assets_bad'] = bad; out['http_errors'] = [e for e in errs if 'favicon.ico' not in e[0]]
