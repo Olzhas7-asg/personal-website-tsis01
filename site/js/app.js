@@ -1,6 +1,6 @@
 (function () {
   var SUP = ["kk", "ru", "en"];
-  var CONTACT_EMAIL = ""; /* set a real public address before launch */
+  var CONTACT_EMAIL = "nurlanolzhas9@gmail.com"; /* public contact address chosen by the author */
 
   function pick() {
     var q = new URLSearchParams(location.search).get("lang");

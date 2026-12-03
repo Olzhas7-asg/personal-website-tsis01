@@ -176,7 +176,7 @@ T(['Risk', 'Likelihood / impact', 'Mitigation'], [
     ['Account security (hosting, repository)', 'Medium / High', 'Strong unique password and 2FA recommended; no passwords or tokens in source or submission'],
     ['Spam through the contact method', 'Medium / Low', 'Form prepares a mailto in the visitor\'s own mail client; no server endpoint'],
 ], [5.5, 3.5, 7.5])
-P('Contact method: the Contact page uses a client-side validated form that opens the visitor\'s own email program (mailto). A dedicated public address, not a personal one, is configured in one constant (CONTACT_EMAIL in js/app.js) before launch.')
+P('Contact method: the Contact page uses a client-side validated form that opens the visitor\'s own email program (mailto). The public contact address (chosen by the author) is configured in one constant (CONTACT_EMAIL in js/app.js); it is not written on the pages themselves, only used for the mailto link. Spam risk accepted by the author.')
 
 # ---------- T3 ----------
 H('3. Software design and UML (Task 3)')
@@ -272,7 +272,7 @@ T(['#', 'Defect', 'Found by', 'Fix'], [
 H('6.5 Security and dependability review', 2)
 B(['HTTPS: provided by InfinityFree for the free subdomain; to be verified after deployment (D-01). The site contains no mixed-content references (no external URLs, T19).',
    'Input validation: client-side validation of name/email/message; text is assigned with textContent (never innerHTML), so injected HTML is not rendered (T13).',
-   'Secret handling: none in the source; the contact address is a placeholder constant to be set to a non-personal public address; no hosting/account passwords are included in the submission.',
+   'Secret handling: none in the source; the contact address is one configurable constant chosen by the author (no passwords or keys); no hosting/account passwords are included in the submission.',
    'Authentication: not implemented (out of scope; no private content is stored on the site).',
    'Graceful failure: unknown URLs return 404 without breaking the site (T17); if localStorage is unavailable the code falls back safely (try/catch); if a translation key is missing the English text is used.',
    'Backup: source is in a git repository; archive of the release and a copy of the repository folder should be kept (cloud drive/USB).'])
