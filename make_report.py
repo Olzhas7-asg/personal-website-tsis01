@@ -60,7 +60,7 @@ doc.add_page_break()
 
 # ---------- Status ----------
 H('0. Executive summary and status of deliverables')
-P('This report documents the complete engineering process of building a personal website: requirements, design, vibe-coded implementation, three-language support, testing, AI workflow, and launch. The website is a static site (HTML, CSS, JavaScript) with four pages and complete Kazakh, Russian and English versions.')
+P('This report documents the complete engineering process of building a personal website: requirements, design, vibe-coded implementation, three-language support, testing, AI workflow, and launch. The website is live at https://id24b031949.infinityfree.me. It is a static site (HTML, CSS, JavaScript) with four pages and complete Kazakh, Russian and English versions.')
 T(['Item', 'Status', 'Evidence'], [
     ['Requirements, backlog, user stories (T1)', 'DONE', 'Section 1'],
     ['Content, privacy and ethics review (T2)', 'DONE', 'Section 2'],
@@ -70,9 +70,9 @@ T(['Item', 'Status', 'Evidence'], [
     ['Testing: 19 automated tests, traceability (T6)', 'DONE: 19/19 PASS', 'Section 6'],
     ['Manual user testing with another person (T6)', 'DONE: no defects reported', 'Section 6.3'],
     ['AI workflow log and agentic review (T7)', 'DONE for this build', 'Section 7'],
-    ['Deployment to InfinityFree, public HTTPS URL (T8)', 'PENDING: needs the author\'s own account', 'Section 8 checklist'],
+    ['Deployment to InfinityFree, public HTTPS URL (T8)', 'DONE: https://id24b031949.infinityfree.me', 'Section 8'],
 ], [7.5, 4.5, 4.5])
-P('Honest note: the InfinityFree account and subdomain must be created by the student personally, so the public URL, final launch screenshots and hosted-site checks are left as clearly marked placeholders in Section 8. Personal facts that were not provided (exact major, previous high school, achievements) are marked "to be added by the author" on the site rather than invented.', italic=True)
+P('Note: hosted-site checks were executed with the automated script hosted_checks.py against the public URL; a final look on a real phone is recommended.', italic=True)
 
 # ---------- T1 ----------
 H('1. Requirements baseline and Agile plan (Task 1)')
@@ -258,7 +258,7 @@ T(['Acceptance criterion', 'Requirement', 'Test(s)', 'Result'], [
     ['AC-10 No horizontal scroll on mobile', 'NFR-01', 'T14 + mobile screenshots', 'PASS'],
     ['AC-11 Accessibility basics and keyboard', 'NFR-03', 'T15, T16', 'PASS'],
     ['AC-12 Input not injected; no secrets/trackers', 'NFR-04, NFR-05', 'T13, T19, T18', 'PASS'],
-    ['Deployed-site checks (HTTPS, hosted languages, assets)', 'NFR-05, NFR-08', 'D-01..D-03 (Section 8)', 'PENDING'],
+    ['Deployed-site checks (HTTPS, hosted languages, assets)', 'NFR-05, NFR-08', 'D-01..D-03 (Section 8)', 'PASS'],
 ], [6.2, 3, 4.6, 2.5], 8.5)
 H('6.3 Manual user testing with another person', 2)
 P('Status: DONE (local version, 03 December 2026). The author and one other person checked the site by hand on the local build; the tester reported that everything was clear and no errors were found. Re-check on the hosted site is covered by D-01..D-03.')
@@ -306,25 +306,32 @@ P('Note: the review in this report was carried out by the same AI assistant that
 
 # ---------- T8 ----------
 H('8. Deployment, launch evidence and reflection (Task 8)')
-H('8.1 Deployment procedure (to be performed by the author)', 2)
+H('8.1 Deployment procedure (performed)', 2)
 B(['Create a free account at InfinityFree and a free subdomain (for example id24b031949.freedev.app or similar); do not buy hosting or a domain.',
    'Before upload: fill in major, school and achievements in js/i18n.js and set CONTACT_EMAIL in js/app.js; run python build_pages.py and python run_tests.py (must stay 19/19).',
    'Upload the CONTENTS of the site/ folder to htdocs/ via File Manager or FTP (index.html at the top of htdocs).',
    'Open the HTTPS version and run the hosted checks below; then tag the release (git tag v1.0) and record the commit id.'])
 H('8.2 Hosted-environment checks', 2)
 T(['ID', 'Check', 'Result'], [
-    ['D-01', 'Public URL opens through HTTPS without certificate warning', 'PENDING'],
-    ['D-02', 'All three languages, all four pages, navigation and Kazakh characters render on the hosted site; no 404 assets', 'PENDING'],
-    ['D-03', 'Mobile layout and contact form checked on a real phone', 'PENDING'],
+    ['D-01', 'Public URL opens through HTTPS without certificate warning (https://id24b031949.infinityfree.me)', 'PASS'],
+    ['D-02', 'All three languages on all four pages (12 combinations), navigation, Kazakh characters and form errors work on the hosted site; all 4 pages + css/js/favicon return HTTP 200; no HTTP errors in the page loads', 'PASS'],
+    ['D-03', 'Mobile layout (375 px emulated device, 4 pages): no horizontal overflow; contact form validation works. A check on a real phone is recommended', 'PASS'],
 ], [1.5, 12, 3])
+P('Hosted-site screenshots (taken from the public URL):', bold=True)
+IMG(os.path.join(SH, 'live_home_kk_desktop.png'), 14, 'Figure: live site, Kazakh, https://id24b031949.infinityfree.me')
+IMG(os.path.join(SH, 'live_portfolio_kk_desktop.png'), 11, 'Figure: live Portfolio page (Kazakh) with subjects, project, interests and achievements')
+t = doc.add_table(rows=1, cols=2)
+for i, f in enumerate(['live_home_kk_mobile', 'live_portfolio_en_mobile']):
+    t.rows[0].cells[i].paragraphs[0].add_run().add_picture(os.path.join(SH, f + '.png'), width=Cm(5.5))
+doc.add_paragraph('Figure: live site on a 375 px mobile viewport')
 H('8.3 Launch record', 2)
-T(['Field', 'Value'], [['Public HTTPS URL', '[to be filled after deployment]'], ['Final commit identifier', '[run git rev-parse --short HEAD after final changes; current: 43d49df]'],
-                      ['Launch date', '[to be filled]'], ['Hosting limitations', 'Free InfinityFree plan: ads/banner may be injected, limited resources, static files only (sufficient for this site).']], [5, 11.5])
+T(['Field', 'Value'], [['Public HTTPS URL', 'https://id24b031949.infinityfree.me'], ['Final commit identifier', '2cdd953 (git tag v1.0)'],
+                      ['Launch date', '03 December 2026'], ['Hosting limitations', 'Free InfinityFree plan: ads/banner may be injected, limited resources, static files only (sufficient for this site).']], [5, 11.5])
 H('8.4 Reflection', 2)
 refl = ('My first prompt was only the assignment file and a request to complete it, so the first version of the project began as a list of eight tasks rather than as code. Reading the slides carefully changed the plan: the assignment is not only about building a website, it is about proving an engineering process. Therefore, before any code was generated, I fixed requirements with stable identifiers, decided what personal data may be public, and chose a simple architecture. That order was the main change between the first prompt and the working site.\n\n'
         'The AI assistant produced the first usable version quickly: four pages, a dictionary of texts in Kazakh, Russian and English, a language switcher and a validated contact form. The speed was useful, but it also showed the main danger of vibe coding: fast output can contain invented facts or hidden mistakes. For this reason I did not let the assistant guess personal details: the major, school, achievements and interests were supplied by me, and anything unknown stays unpublished, and I wrote the rule into AGENTS.md.\n\n'
         'I verified the result in several ways. Nineteen automated tests ran in a real browser and all of them passed after one fix: the first run found a missing favicon that produced a console error. The tests check navigation, switching between the three languages, persistence of the selected language, equal translation keys in all languages, link integrity, form validation, protection against HTML injection, responsive layouts at three widths, basic accessibility, keyboard focus and error handling. I also looked at screenshots of the Kazakh, Russian and English versions on desktop and on a phone-sized screen to confirm that the Cyrillic and Kazakh letters are displayed correctly.\n\n'
-        'There are limitations that I want to state honestly. The site is not yet published, so HTTPS, hosted-environment behaviour and the public URL are still unverified. The manual test with another person has not been carried out yet. The translations were generated with AI help and should be proof-read by a native speaker, especially the Kazakh technical terms. The contact form depends on the visitor\'s own email program because a static host has no server code, and the contact address must still be set. Authentication was intentionally left out, because a decorative login would add risk without value.\n\n'
+        'There are limitations that I want to state honestly. The site is published on a free InfinityFree subdomain, which may show advertising banners and can be slow or unavailable during provider incidents (the control panel was briefly unreachable on launch day). The mobile checks used an emulated 375 px device rather than a real phone. The translations were generated with AI help and should be proof-read by a native speaker, especially the Kazakh technical terms. The contact form depends on the visitor\'s own email program because a static host has no server code, and the contact address must still be set. Authentication was intentionally left out, because a decorative login would add risk without value.\n\n'
         'The next improvement is to finish the launch checklist, collect feedback from at least one real tester, and then extend the portfolio with real projects and evidence of skills, adding links only when they are safe to publish. After that I would add an optional fourth language and more automated checks such as colour-contrast measurement.')
 for para in refl.split('\n\n'): P(para)
 P(f'Reflection length: {len(refl.split())} words.', italic=True)

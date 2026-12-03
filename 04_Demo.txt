@@ -1,0 +1,6 @@
+Public HTTPS URL: https://id24b031949.infinityfree.me
+Final commit identifier: 2cdd953 (tag v1.0)
+Launch date: 03 December 2026
+Test credentials: none (the site has no login)
+Repository link: (add your GitHub link for this website repository here)
+Known limitations: free InfinityFree hosting may show ad banners and can be briefly unavailable; contact form opens the visitor's mail client (mailto, no server); translations produced with AI help; no authentication by design.
